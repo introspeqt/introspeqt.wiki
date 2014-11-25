@@ -1,5 +1,3 @@
-## Output
-
 ### Structure
 
 The output has the following structure:
