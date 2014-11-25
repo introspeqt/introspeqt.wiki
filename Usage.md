@@ -1,5 +1,3 @@
-## Usage
-
 The first thing that we need to do is to import `introspeqt`:
 
 	import introspeqt
