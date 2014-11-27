@@ -6,7 +6,7 @@ Once done, we need to specify the folder in which we want to save the log file c
 
 	introspeqt.log_path = r'x:\data\'
 
-`QEvents` are specified by adding them to `event_list` of the `introspeqt` module. (if no `QEvents` are specified in the `event_list` list, the only event tracked will be `QEvent.Type.MouseButtonPress`):
+`QEvents` are specified by adding them to `event_list` of the `introspeqt` module. (if none is specified, the only event tracked will be `QEvent.Type.MouseButtonPress`):
 
     introspeqt.event_list.extend(['PySide.QtCore.QEvent.Type.MouseButtonPress',
                                   'PySide.QtCore.QEvent.Type.Wheel',
