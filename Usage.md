@@ -1,6 +1,8 @@
 The first thing that we need to do is to import `introspeqt`:
 
-	import introspeqt
+```python
+import introspeqt
+```
 
 Once done, we need to specify the folder in which we want to save the log file created by `introspeqt`. That is done setting the `log_path` variable of the module recently imported:
 
